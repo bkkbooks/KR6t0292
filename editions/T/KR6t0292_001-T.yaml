@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6t0292/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 坐禪用心記序龍樹圓月相本來無欠缺而一念雲興遮性天方寸霧涌昧心地則陰陰晦晦不殊長夜是皆係坐禪用心之所失也是故我曩祖瑩山大師決三昧源翻言辭海撰述此記一篇揚波瀾於後昆以示用心之術如此也若人伐柯於此無失厥則夫性天雲心地霧舒蟾輝發兎光朗朗然掛繩床角耀耀乎照蒲團上所謂佛性相諸佛體不待提婆饒舌而顯現也予偶得此記不忍嚢藏禪餘挍勘乃梓行之蓋欲令朗朗耀耀者遍及盡十方取盡十方以作繩床角蒲團上是流通之心也延寶庚申佛成道日加州椙樹林大乘護國禪寺白卍山和南題
+  hash: sha256:75e6c6159b0e4c4eedf7d9bd055f03eda24deff5395e61084d4c9813ee2c27cf
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0292_T_001-0412a03.h.1, level: 2, head_text: 坐禪用心記序}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0292_T_001-0412a03.h.1}
+metadata:
+  title: 坐禪用心記
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0292.xml
+hash: sha256:c2b025f569a9009f11e400606290fd94b5a699d226201a20668d1d0218f594cd

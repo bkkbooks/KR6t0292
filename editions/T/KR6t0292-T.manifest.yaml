@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6t0292/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0292/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0292_001-T.yaml, hash: 'sha256:c2b025f569a9009f11e400606290fd94b5a699d226201a20668d1d0218f594cd'}
+  - {seq: 2, filename: KR6t0292_002-T.yaml, hash: 'sha256:1f923dc482a548384ad76a1b163af406da232a00d1d028e7f1352e9fc54283df'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0292_001-T.markers.yaml, hash: 'sha256:d84b85b22da8ba3bf6582712bf7dc73a43ecc0e88a7b11ab7c239cef6e368998'}
+  - {seq: 2, role: markers, filename: assets/KR6t0292_002-T.markers.yaml, hash: 'sha256:ca7a8812c2ca30dbbd83b296d3afc616de5f41ed9a55c2697cdc751c7b3a2d47'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 217
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 3040
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0292_T_002-0412a18.h.2
+    span:
+    - body
+    - 0
+    - 3040
+  label: 坐禪用心記
+  type: section
+  level: 2
+metadata:
+  title: 坐禪用心記
+  identifiers:
+    krp: KR6t0292
+    canon: T
+    vol: '82'
+    'no': '2586'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0292.xml
+  edition:
+    short: T
+hash: sha256:519fc06bf3ddf669535fd6b94ff44df8417e53bb970b3f36033e0feaed10e8a1
